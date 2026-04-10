@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PhoneLookup.API/PhoneLookup.API.csproj" />
+  <Project Path="PhoneLookup.Application/PhoneLookup.Application.csproj" />
+  <Project Path="PhoneLookup.Domain/PhoneLookup.Domain.csproj" />
+  <Project Path="PhoneLookup.Infrastructure/PhoneLookup.Infrastructure.csproj" />
+</Solution>
